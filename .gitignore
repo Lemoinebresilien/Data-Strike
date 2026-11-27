@@ -1,0 +1,24 @@
+# ===== Identifiants de la BDD =====
+# Contient le mot de passe MySQL : ne jamais l'envoyer sur GitHub
+src/constantes.php
+
+# ===== Données téléchargées =====
+# Gros fichier JSON de CSGO-API, se retélécharge avec curl
+data/skins.json
+
+# ===== Fichiers de test =====
+test_api.php
+
+# ===== Éditeur =====
+.vscode/
+.idea/
+
+# ===== Système =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Divers =====
+*.log
+*.tmp
+*.bak
